@@ -1,0 +1,32 @@
+# Build
+build/
+.gradle/
+*.apk
+*.aab
+*.ipa
+*.framework
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+
+# Local
+local.properties
+*.log
+
+# Kotlin
+.kotlin/
+*.class
+*.jar
+*.war
+
+# Android
+/captures
+.externalNativeBuild
+.cxx
+
+# Compose
+compose-desktop/
